@@ -1,6 +1,6 @@
 # Unity Workshop
 
-### Welcome to the wiki of the **Unity Workshop** for the IEEE UP Student Branch Code Week 2020!
+**Welcome to the wiki of the Unity Workshop for the IEEE UP Student Branch Code Week 2020!**
 
 People attending this workshop were intended to develop a level for a 2D Platformer in Unity 2020.1.9f1.
 
